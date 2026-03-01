@@ -1,0 +1,7 @@
+[package]
+name = "writer"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]

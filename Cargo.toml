@@ -1,6 +1,12 @@
-[package]
-name = "cp_rust_boilerplate"
-version = "0.1.0"
-edition = "2024"
+[workspace]
+resolver = "3"
+members = ["libs/*", "runner"]
 
-[dependencies]
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+authors = ["afesunov fsnv04@gmail.com"]
+
+[workspace.dependencies]
+scanner = { path = "libs/scanner" }
+writer = { path = "libs/writer" }
